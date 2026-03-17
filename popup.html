@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+body{
+    width: 300px;
+    max-width: 300px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 6px;
+    background: #f0f4ff;
+    color: #1a2f5b;
+    box-sizing: border-box;
+}
+
+#popupWrapper {
+    border: 2px solid #4f66d4;
+    border-radius: 10px;
+    background: white;
+    padding: 10px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.21);
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    min-height: 160px;
+}
+
+
+.header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.logo{
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 1px solid #b0c4ff;
+}
+
+h3{
+    margin: 0;
+    font-size: 16px;
+}
+
+small{
+    color: #4a608f;
+    font-size: 11px;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid #6d7de6;
+    border-radius: 6px;
+    background: linear-gradient(180deg, #6276e0, #4a61c9);
+    color: white;
+    font-weight: 600;
+    transition: transform 0.12s ease, background 0.2s ease;
+}
+
+button:hover{background: linear-gradient(180deg, #4057c3, #3245a9);transform: translateY(-1px);}
+
+button:active{transform: translateY(1px);}
+
+.status{
+    margin-top: 10px;
+    font-size: 12px;
+    min-height: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="popupWrapper">
+  <div class="header">
+    <img src="icon.jpg" alt="PTIT" class="logo" />
+    <div>
+      <h3>PTIT Export</h3>
+      <small>Xuất lịch TKB thành file ICS</small>
+    </div>
+  </div>
+
+  <button id="exportBtn">📥 Tải ICS</button>
+  <div id="status" class="status"></div>
+</div>
+
+<script src="popup.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "PTIT Schedule Export",
+  "version": "1.0",
+  "description": "Xuất thời khóa biểu PTIT thành file ICS",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "https://uis.ptithcm.edu.vn/*"
+  ],
+  "icons": {
+    "16": "icon.jpg",
+    "48": "icon.jpg",
+    "128": "icon.jpg"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icon.jpg",
+      "48": "icon.jpg",
+      "128": "icon.jpg"
+    },
+    "default_popup": "popup.html"
+  }
+}

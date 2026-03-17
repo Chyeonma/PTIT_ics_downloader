@@ -1,0 +1,23 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (nếu cần trong tương lai)
+node_modules/
+package-lock.json
+
+# Packed extension
+*.crx
+*.pem
+*.zip
+
+# Gemini AI
+.gemini/
